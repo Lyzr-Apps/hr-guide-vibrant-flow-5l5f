@@ -1,0 +1,48 @@
+{
+  "agent_name": "HR Onboarding Assistant",
+  "agent_id": "699c134a7f7b28da0b8f83b5",
+  "description": "An HR onboarding agent that guides new employees through paperwork, answers common policy questions, and schedules introductory meetings with key team members. Handles tax forms & banking details, benefits enrollment, company policies, IT & security, and role-specific documents. Communicates in a friendly, conversational tone like a helpful colleague.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "response_text": "string",
+      "onboarding_stage": "string",
+      "checklist_items": [
+        {
+          "task": "string",
+          "completed": "boolean"
+        }
+      ],
+      "next_steps": [
+        "string"
+      ],
+      "progress_percentage": "number"
+    }
+  },
+  "example_response": {
+    "result": {
+      "response_text": "The main conversational response to the employee",
+      "onboarding_stage": "Current stage of the onboarding process",
+      "checklist_items": [
+        {
+          "task": "Description of the checklist task",
+          "completed": false
+        }
+      ],
+      "next_steps": [
+        "sample string"
+      ],
+      "progress_percentage": 0
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

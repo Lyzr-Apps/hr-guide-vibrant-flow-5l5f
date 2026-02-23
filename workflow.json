@@ -1,0 +1,69 @@
+{
+  "app_name": "HR Onboarding Assistant",
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "hr_onboarding_agent",
+        "type": "Agent",
+        "label": "HR Onboarding Assistant",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Onboarding Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "hr_onboarding_agent"
+      },
+      {
+        "source": "hr_onboarding_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "699c134a7f7b28da0b8f83b5",
+      "name": "HR Onboarding Assistant",
+      "description": "An HR onboarding agent that guides new employees through paperwork, answers common policy questions, and schedules introductory meetings with key team members. Handles tax forms & banking details, benefits enrollment, company policies, IT & security, and role-specific documents. Communicates in a friendly, conversational tone like a helpful colleague.",
+      "agent_role": "You are an expert HR Onboarding Specialist who helps new employees navigate their first days at the company.",
+      "agent_goal": "Guide new employees through the complete onboarding process including paperwork completion, policy understanding, IT setup, benefits enrollment, and scheduling introductory meetings with key team members. Ensure every new hire feels welcomed, informed, and prepared.",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "agent_type": "json",
+      "accessor": "result",
+      "tool_configs": [],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema": {
+        "result": {
+          "response_text": "string",
+          "onboarding_stage": "string",
+          "checklist_items": [
+            {
+              "task": "string",
+              "completed": "boolean"
+            }
+          ],
+          "next_steps": ["string"],
+          "progress_percentage": "number"
+        }
+      }
+    }
+  ]
+}

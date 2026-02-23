@@ -1,0 +1,15 @@
+{
+  "app_name": "HR Onboarding Assistant",
+  "agents": [
+    {
+      "agent_id": "699c134a7f7b28da0b8f83b5",
+      "name": "HR Onboarding Assistant",
+      "node_id": "hr_onboarding_agent",
+      "agent_type": "json",
+      "accessor": "result"
+    }
+  ],
+  "rag_ids": [],
+  "schedule_ids": [],
+  "schedules": []
+}
